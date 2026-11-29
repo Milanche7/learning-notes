@@ -1009,3 +1009,17 @@ Started **Exercise 08 — Windows Endpoint Incident Investigation**, investigati
 Preparing to start Course 4 tomorrow.
 
 
+# Day 60 — November 29, 2026
+
+
+Started Course 4 — Network, System & Infrastructure Security.
+
+Studied infrastructure security, network architecture, segmentation, security zones, and trust boundaries.
+
+Practiced through TryHackMe rooms.
+
+Continued Exercise 08 — Windows Endpoint Incident Investigation.
+
+    Reached Day 60 of my cybersecurity journey.
+
+
