@@ -1020,6 +1020,6 @@ Practiced through TryHackMe rooms.
 
 Continued Exercise 08 — Windows Endpoint Incident Investigation.
 
-    Reached Day 60 of my cybersecurity journey.
+Reached Day 60 of my cybersecurity journey.
 
 
