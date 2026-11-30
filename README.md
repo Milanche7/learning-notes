@@ -1023,3 +1023,13 @@ Continued Exercise 08 — Windows Endpoint Incident Investigation.
 Reached Day 60 of my cybersecurity journey.
 
 
+# Day 61 — November 30, 2026
+
+Studied firewall configuration and network protection.
+
+Practiced through TryHackMe rooms.
+
+Attended a live class on Secure Architecture & Traffic Protection, covering firewalls, network security, and secure remote access.
+
+Preparing for the Tryhackme's Advent CTF starting tomorrow.
+
