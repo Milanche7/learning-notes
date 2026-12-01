@@ -1033,3 +1033,13 @@ Attended a live class on Secure Architecture & Traffic Protection, covering fire
 
 Preparing for the Tryhackme's Advent CTF starting tomorrow.
 
+
+# Day 62 — December 1, 2026
+
+
+Studied SSH and RDP, their purpose, access management, and security.
+
+Completed Exercise 08 — Windows Endpoint Incident Investigation. Documentation coming soon.
+
+Started participating in the TryHackMe Advent CTF.
+
