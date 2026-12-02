@@ -1043,3 +1043,15 @@ Completed Exercise 08 — Windows Endpoint Incident Investigation. Documentation
 
 Started participating in the TryHackMe Advent CTF.
 
+
+# Day 63 — December 2, 2026
+
+
+Studied VPNs, how they work, and their role in secure connectivity.
+
+Learned Wireshark fundamentals and basic packet analysis terminology.
+
+Participated in Day 2 of the TryHackMe Advent CTF.
+
+Completed the documentation for Exercise 08 — Windows Endpoint Incident Investigation.
+
