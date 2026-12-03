@@ -1055,3 +1055,15 @@ Participated in Day 2 of the TryHackMe Advent CTF.
 
 Completed the documentation for Exercise 08 — Windows Endpoint Incident Investigation.
 
+
+# Day 64 — December 3, 2026
+
+
+Studied IDS and IPS fundamentals and their role in network security.
+
+Completed a practical exercise using Suricata to read and analyze logs.
+
+Continued the TryHackMe Advent CTF.
+
+Completed a challenging Advent Side Quest.
+
