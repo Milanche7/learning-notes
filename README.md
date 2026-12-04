@@ -1067,3 +1067,12 @@ Continued the TryHackMe Advent CTF.
 
 Completed a challenging Advent Side Quest.
 
+
+# Day 65 — December 4, 2026
+
+
+Studied System Hardening, focusing on Windows security and reducing system vulnerabilities.
+
+Continued participating in the TryHackMe Advent CTF.
+
+Started exploring ideas for the next Proxmox cybersecurity home lab exercise.
