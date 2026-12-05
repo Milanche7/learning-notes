@@ -1075,4 +1075,18 @@ Studied System Hardening, focusing on Windows security and reducing system vulne
 
 Continued participating in the TryHackMe Advent CTF.
 
-Started exploring ideas for the next Proxmox cybersecurity home lab exercise.
+Started exploring ideas for the next home lab exercise.
+
+
+# Day 66 — December 5, 2026
+
+
+Studied Linux and server hardening.
+
+Learned about securing network devices, including switches, routers, access points, and Wi-Fi.
+
+Continued participating in the TryHackMe Advent CTF.
+
+Decided on the topic for my next home lab exercise. More details coming soon.
+
+
