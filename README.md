@@ -1090,3 +1090,14 @@ Continued participating in the TryHackMe Advent CTF.
 Decided on the topic for my next home lab exercise. More details coming soon.
 
 
+# Day 67 — December 6, 2026
+
+Studied attack surface reduction, including unnecessary services, ports, applications, and excessive privileges.
+
+Learned about secure configurations and configuration drift, including how to manage and resolve it.
+
+Continued the TryHackMe Advent CTF.
+
+Worked on Exercise 09 — Windows Privilege Escalation & Local Administrator Group Abuse Investigation.
+
+
