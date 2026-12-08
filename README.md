@@ -1114,3 +1114,15 @@ Continued the TryHackMe Advent CTF.
 Attended a live class reviewing topics from the second module.
 
 
+# Day 69 — December 8, 2026
+
+
+Studied security baselines and predefined security configurations.
+
+Learned about baseline validation and configuration assessment.
+
+Continued the TryHackMe Advent CTF.
+
+Completed Exercise 09 — Windows Privilege Escalation & Local Administrator Group Abuse Investigation. Documentation coming soon.
+
+
