@@ -1126,3 +1126,15 @@ Continued the TryHackMe Advent CTF.
 Completed Exercise 09 — Windows Privilege Escalation & Local Administrator Group Abuse Investigation. Documentation coming soon.
 
 
+# Day 70 — December 9, 2026
+
+
+Studied Infrastructure Security Assessment, focusing on identifying weaknesses, evaluating risks, and determining improvements.
+
+Published documentation for Exercise 09 — Windows Privilege Escalation & Local Administrator Group Abuse Investigation.
+
+Continued the TryHackMe Advent CTF and completed Side Quest 2.
+
+Prepared for the next course assignment, applying concepts covered in recent lessons.
+
+
