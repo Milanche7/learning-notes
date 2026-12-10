@@ -1138,3 +1138,13 @@ Continued the TryHackMe Advent CTF and completed Side Quest 2.
 Prepared for the next course assignment, applying concepts covered in recent lessons.
 
 
+# Day 71 — December 10, 2026
+
+
+Worked on the Network, System & Infrastructure Security assignment and completed approximately half of it.
+
+Continued the TryHackMe Advent CTF.
+
+Planning to finish the remaining part of the assignment tomorrow and apply recent course concepts in practice.
+
+
