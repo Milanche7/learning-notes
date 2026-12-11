@@ -1148,3 +1148,15 @@ Continued the TryHackMe Advent CTF.
 Planning to finish the remaining part of the assignment tomorrow and apply recent course concepts in practice.
 
 
+# Day 72 — December 11, 2026
+
+
+Completed the Network, System & Infrastructure Security assignment.
+
+Preparing documentation for the assignment and GitHub publication.
+
+Continued the TryHackMe Advent CTF.
+
+Completed the third Advent Side Quest, which was particularly challenging.
+
+
