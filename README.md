@@ -1160,3 +1160,14 @@ Continued the TryHackMe Advent CTF.
 Completed the third Advent Side Quest, which was particularly challenging.
 
 
+# Day 73 — December 12, 2026
+
+
+Reviewed topics from Network, System & Infrastructure Security.
+
+Worked through practice tests to reinforce recent lessons.
+
+Continued the TryHackMe Advent CTF.
+
+Documented and published the latest course assignment on GitHub.
+
