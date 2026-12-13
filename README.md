@@ -1171,3 +1171,15 @@ Continued the TryHackMe Advent CTF.
 
 Documented and published the latest course assignment on GitHub.
 
+
+# Day 74 — December 13, 2026
+
+
+Continued reviewing Network, System & Infrastructure Security topics.
+
+Worked through practice tests.
+
+Completed today's TryHackMe Advent CTF challenges.
+
+Took a lighter day to rest and recharge.
+
