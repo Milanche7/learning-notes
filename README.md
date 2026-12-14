@@ -1183,3 +1183,14 @@ Completed today's TryHackMe Advent CTF challenges.
 
 Took a lighter day to rest and recharge.
 
+
+# Day 75 — December 14, 2026
+
+
+Continued reviewing Network, System & Infrastructure Security topics.
+
+Attended the final live class and completed the course.
+
+Continued participating in the TryHackMe Advent CTF.
+
+Completed another stage of my cybersecurity learning journey!
