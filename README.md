@@ -1194,3 +1194,14 @@ Attended the final live class and completed the course.
 Continued participating in the TryHackMe Advent CTF.
 
 Completed another stage of my cybersecurity learning journey!
+
+ 
+# Day 76 — December 15, 2026
+
+Continued reviewing Network, System & Infrastructure Security topics.
+
+Started a new exercise in my Proxmox cybersecurity home lab.
+
+Continued participating in the TryHackMe Advent CTF.
+
+More details about the new exercise coming soon.
