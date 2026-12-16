@@ -1205,3 +1205,13 @@ Started a new exercise in my Proxmox cybersecurity home lab.
 Continued participating in the TryHackMe Advent CTF.
 
 More details about the new exercise coming soon.
+
+
+# Day 77 — December 16, 2026
+
+
+Reviewed Network, System & Infrastructure Security topics.
+
+Continued working on a new Proxmox home lab exercise.
+
+Participated in the TryHackMe Advent CTF.
