@@ -1215,3 +1215,15 @@ Reviewed Network, System & Infrastructure Security topics.
 Continued working on a new Proxmox home lab exercise.
 
 Participated in the TryHackMe Advent CTF.
+
+
+# Day 78 — December 17, 2026
+
+
+Continued reviewing topics from the previous course.
+
+Worked on TryHackMe Advent CTF challenges.
+
+Decided to use OWASP Juice Shop for my new Proxmox home lab exercise, focusing on web application vulnerability exploitation.
+
+Preparing for the next course, which starts on Sunday.
