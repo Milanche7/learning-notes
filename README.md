@@ -1227,3 +1227,14 @@ Worked on TryHackMe Advent CTF challenges.
 Decided to use OWASP Juice Shop for my new Proxmox home lab exercise, focusing on web application vulnerability exploitation.
 
 Preparing for the next course, which starts on Sunday.
+
+
+# Day 79 — December 18, 2026
+
+Continued reviewing topics from the previous course.
+
+Worked on TryHackMe Advent CTF challenges.
+
+Continued working on my OWASP Juice Shop home lab exercise.
+
+Enjoyed the practical web application exploitation work and decided to look for more similar exercises to develop real-world cybersecurity skills.
