@@ -1238,3 +1238,14 @@ Worked on TryHackMe Advent CTF challenges.
 Continued working on my OWASP Juice Shop home lab exercise.
 
 Enjoyed the practical web application exploitation work and decided to look for more similar exercises to develop real-world cybersecurity skills.
+
+
+# Day 80 — December 19, 2026
+
+Finished reviewing the material from the previous course.
+
+ Completed Exercise 10 in my Proxmox home lab. Documentation coming soon.
+
+Continued working on TryHackMe Advent CTF challenges.
+
+Started thinking about creating a different learning and practice plan to set clearer goals and track my progress.
