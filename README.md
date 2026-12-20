@@ -1249,3 +1249,18 @@ Finished reviewing the material from the previous course.
 Continued working on TryHackMe Advent CTF challenges.
 
 Started thinking about creating a different learning and practice plan to set clearer goals and track my progress.
+
+
+# Day 81 — December 20, 2026
+
+Started a new course: Cloud Security.
+
+Studied Identity as the Security Perimeter.
+
+Learned about MFA, SSO, SAML, OAuth 2.0, and OpenID Connect.
+
+Published the documentation for Exercise 10
+
+Continued working on TryHackMe Advent CTF.
+
+    Started exploring OverTheWire challenges.
