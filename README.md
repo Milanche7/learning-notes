@@ -1253,6 +1253,7 @@ Started thinking about creating a different learning and practice plan to set cl
 
 # Day 81 — December 20, 2026
 
+
 Started a new course: Cloud Security.
 
 Studied Identity as the Security Perimeter.
@@ -1263,4 +1264,20 @@ Published the documentation for Exercise 10
 
 Continued working on TryHackMe Advent CTF.
 
-    Started exploring OverTheWire challenges.
+Started exploring OverTheWire challenges.
+
+
+# Day 82 — December 21, 2026
+
+
+Studied Account Security and Access Control as part of the Cloud Security course.
+
+Created a free Microsoft Azure account and explored the platform.
+
+Learned about Microsoft Entra ID, identity management, access control models, and cloud access security.
+
+Worked on several OverTheWire challenges.
+
+Continued with TryHackMe Advent CTF.
+
+Attended a live class covering the first part of the Cloud Security course.
