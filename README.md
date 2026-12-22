@@ -1281,3 +1281,17 @@ Worked on several OverTheWire challenges.
 Continued with TryHackMe Advent CTF.
 
 Attended a live class covering the first part of the Cloud Security course.
+
+
+# Day 83 — December 22, 2026
+
+
+Studied Identity Security Analysis and Login Investigation.
+
+Learned about common identity attacks, including brute force, password spraying, credential stuffing, and phishing.
+
+Practiced understanding Microsoft Entra ID sign-in logs and identifying suspicious login activity.
+
+Continued working on OverTheWire challenges.
+
+Continued with TryHackMe Advent CTF, which is nearing its end.
