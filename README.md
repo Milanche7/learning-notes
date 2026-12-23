@@ -1295,3 +1295,15 @@ Practiced understanding Microsoft Entra ID sign-in logs and identifying suspicio
 Continued working on OverTheWire challenges.
 
 Continued with TryHackMe Advent CTF, which is nearing its end.
+
+
+# Day 84 — December 23, 2026
+
+
+Studied Cloud Attack Surface and learned about potential security weaknesses across cloud environments.
+
+Studied Introduction to Cloud Computing, including how cloud computing works, data centers, and cloud service models.
+
+Continued working on TryHackMe Advent CTF.
+
+Practiced with OverTheWire challenges.
