@@ -1307,3 +1307,17 @@ Studied Introduction to Cloud Computing, including how cloud computing works, da
 Continued working on TryHackMe Advent CTF.
 
 Practiced with OverTheWire challenges.
+
+ 
+# Day 85 — December 24, 2026
+
+
+Studied Cloud Security Architecture, including the shared responsibility model, common cloud risks, and cloud infrastructure protection.
+
+Learned about cloud logging across major providers, where logs are stored, how to read and analyze them, and how to protect them.
+
+Completed the final day of TryHackMe Advent CTF. It was a great learning experience.
+
+Continued practicing OverTheWire challanges.
+
+Started Exercise 11 — Cloud Security Architecture & Log Analysis.
