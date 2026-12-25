@@ -1321,3 +1321,29 @@ Completed the final day of TryHackMe Advent CTF. It was a great learning experie
 Continued practicing OverTheWire challanges.
 
 Started Exercise 11 — Cloud Security Architecture & Log Analysis.
+
+
+# Day 86 — December 25, 2026
+
+
+Studied Cloud Log Analysis and Detection of Suspicious Activities.
+
+Learned how to correlate events, investigate suspicious activity, and distinguish legitimate user actions from potential attacks.
+
+Got introduced to Kusto Query Language (KQL)
+
+Explored cloud security monitoring tools:
+
+Microsoft Defender for Cloud
+
+Microsoft Defender XDR
+
+Amazon GuardDuty
+
+AWS Security Hub
+
+Google Cloud Security Command Center
+
+Continued practicing with OverTheWire.
+
+Started TryHackMe rooms related to the Security Engineer role, an area I am interested.
