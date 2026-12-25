@@ -1334,15 +1334,15 @@ Got introduced to Kusto Query Language (KQL)
 
 Explored cloud security monitoring tools:
 
-Microsoft Defender for Cloud
+    Microsoft Defender for Cloud
 
-Microsoft Defender XDR
+    Microsoft Defender XDR
 
-Amazon GuardDuty
+    Amazon GuardDuty
 
-AWS Security Hub
+    AWS Security Hub
 
-Google Cloud Security Command Center
+    Google Cloud Security Command Center
 
 Continued practicing with OverTheWire.
 
