@@ -1347,3 +1347,19 @@ Explored cloud security monitoring tools:
 Continued practicing with OverTheWire.
 
 Started TryHackMe rooms related to the Security Engineer role, an area I am interested.
+
+
+# Day 87 — December 26, 2026
+
+
+Studied the final lesson of the Cloud Security course: Incident Response in Identity and Cloud Environments.
+
+Learned how to plan, prioritize, and carry out incident response.
+
+Covered response actions for compromised identities and exposed data.
+
+Learned about documenting investigation activities and maintaining a structured response process.
+
+Worked through practical incident response examples connecting topics from the course.
+
+Continued practicing with OverTheWire challenges and TryHackMe rooms.
