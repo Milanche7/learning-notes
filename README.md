@@ -1363,3 +1363,17 @@ Learned about documenting investigation activities and maintaining a structured 
 Worked through practical incident response examples connecting topics from the course.
 
 Continued practicing with OverTheWire challenges and TryHackMe rooms.
+
+
+# Day 88 — December 27, 2026
+
+
+Worked on the Cloud Security assignment.
+
+Practiced with TryHackMe rooms and OverTheWire challenges.
+
+Continued working on Exercise 11 in my Proxmox home lab.
+
+Spent a significant amount of time troubleshooting issues during the work.
+
+Decided to take a short break tomorrow and recharge before continuing.
