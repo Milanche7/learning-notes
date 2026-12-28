@@ -1377,3 +1377,17 @@ Continued working on Exercise 11 in my Proxmox home lab.
 Spent a significant amount of time troubleshooting issues during the work.
 
 Decided to take a short break tomorrow and recharge before continuing.
+
+
+Day 89 — December 28, 2026
+
+
+Had a lighter study day to recharge.
+
+Continued working on the Cloud Security assignment. Planning to complete it tomorrow.
+
+Documentation for the assignment coming soon.
+
+Practiced with a few TryHackMe rooms.
+
+Attended a live class that wrapped up the Cloud Security course.
