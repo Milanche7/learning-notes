@@ -1379,7 +1379,7 @@ Spent a significant amount of time troubleshooting issues during the work.
 Decided to take a short break tomorrow and recharge before continuing.
 
 
-Day 89 — December 28, 2026
+# Day 89 — December 28, 2026
 
 
 Had a lighter study day to recharge.
@@ -1391,3 +1391,19 @@ Documentation for the assignment coming soon.
 Practiced with a few TryHackMe rooms.
 
 Attended a live class that wrapped up the Cloud Security course.
+
+
+# Day 90 — December 29, 2026
+
+
+Reached the third month of my cybersecurity learning journey.
+
+Completed the Cloud Security assignment.
+
+Published the assignment documentation on GitHub.
+
+Continued practicing with TryHackMe rooms.
+
+Worked on OverTheWire challenges.
+
+Another milestone reached, with more practical learning ahead!
