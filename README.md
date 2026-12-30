@@ -1407,3 +1407,17 @@ Continued practicing with TryHackMe rooms.
 Worked on OverTheWire challenges.
 
 Another milestone reached, with more practical learning ahead!
+
+
+# Day 91 — December 30, 2026
+
+
+Reviewed Cloud Security course material.
+
+Practiced with TryHackMe rooms and CTF challenges.
+
+Continued working on OverTheWire challenges.
+
+Made some progress on my current home lab exercise.
+
+Planned to dedicate more time to the exercise in the coming days.
