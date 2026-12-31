@@ -1421,3 +1421,21 @@ Continued working on OverTheWire challenges.
 Made some progress on my current home lab exercise.
 
 Planned to dedicate more time to the exercise in the coming days.
+
+
+# Day 92 — December 31, 2026
+
+
+Continued reviewing Cloud Security course material.
+
+Practiced with TryHackMe rooms and CTF challenges.
+
+Continued working on OverTheWire challenges.
+
+Made further progress on Exercise 11 in my Proxmox home lab.
+
+Started preparing for the CompTIA Security+ exam.
+
+Planning to follow Professor Messer's video course and use practice tests to assess my knowledge and identify areas for improvement.
+
+A good way to end the year. Looking forward to learning more and improving my practical skills in 2027!
