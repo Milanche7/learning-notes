@@ -1439,3 +1439,17 @@ Started preparing for the CompTIA Security+ exam.
 Planning to follow Professor Messer's video course and use practice tests to assess my knowledge and identify areas for improvement.
 
 A good way to end the year. Looking forward to learning more and improving my practical skills in 2027!
+
+
+Day 93 — January 1, 2027
+
+
+Continued reviewing Cloud Security course material.
+
+Practiced with TryHackMe rooms.
+
+Worked on OverTheWire challenges.
+
+Continued working on Exercise 11 in my Proxmox home lab.
+
+Getting close to completing Exercise 11. Documentation coming soon.
